@@ -1,0 +1,65 @@
+# =======================================================
+# DocuMind AI - Root .gitignore
+# Prevents committing secrets, data, and virtual environments
+# =======================================================
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+backend/venv/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# User Uploads, Documents & Indices (Private user data)
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/vector_db/*
+!backend/vector_db/.gitkeep
+
+# Temporary and root data directories (anchored to repo root)
+/uploads/
+/vector_db/
+/chat_history/
+/models/
+*.tmp
+
+# Environment Variables & Secrets
+.env
+.env.*
+*.env
+!.env.example
+!backend/.env.example
+backend/.env
+
+# Node.js & Frontend Build Outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+/dist/
+.vite/
+frontend/.vite/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS & Editor specific files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
